@@ -1,0 +1,15 @@
+#paragrafo{color:red;
+font-size: 32px;
+font-family: 'franklin gothic medium';
+font-weight:bold;
+font-style: italic;
+text-align: justify;
+text-decoration: underline;
+}
+
+a{ font-size:40px;
+    font-family: arial, helvetica, sans-serif;
+    color:black;
+
+
+}
